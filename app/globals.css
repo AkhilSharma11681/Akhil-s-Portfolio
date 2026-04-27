@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+.light {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  background-image:
+    radial-gradient(circle at top, rgba(59, 130, 246, 0.16), transparent 25%),
+    radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.12), transparent 18%),
+    linear-gradient(180deg, #050816 0%, #0a0a0a 45%, #050816 100%);
+  background-attachment: fixed;
+}
+
+.light body {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(59, 130, 246, 0.16), transparent 0, transparent 32%),
+    radial-gradient(circle at 88% 12%, rgba(139, 92, 246, 0.12), transparent 0, transparent 24%),
+    linear-gradient(180deg, #f7faff 0%, #eef4ff 40%, #f8fafc 100%);
+  color: #0f172a;
+}
+
+* {
+  @apply border-border;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.28);
+  color: #ffffff;
+}
+
+.glass-panel {
+  @apply border border-white/10 bg-white/5 backdrop-blur-xl;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.03), 0 24px 80px rgba(2, 6, 23, 0.45);
+}
+
+.light .glass-panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.72));
+  border-color: rgba(148, 163, 184, 0.24);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 24px 60px rgba(148, 163, 184, 0.22);
+}
+
+.text-gradient {
+  @apply bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent;
+}
+
+.light .text-gradient {
+  background-image: linear-gradient(135deg, #0f172a 0%, #1e3a8a 52%, #2563eb 100%);
+}
+
+.accent-gradient {
+  @apply bg-gradient-to-r from-accent to-accentSecondary bg-clip-text text-transparent;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.light .hero-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+  opacity: 0.55;
+}
+
+.mask-fade {
+  mask-image: linear-gradient(to bottom, transparent, black 12%, black 88%, transparent);
+}
+
+.light .text-white,
+.light .text-slate-100,
+.light .text-slate-200,
+.light .text-slate-300 {
+  color: rgb(15 23 42) !important;
+}
+
+.light .text-slate-400,
+.light .text-slate-500 {
+  color: rgb(71 85 105) !important;
+}
+
+.light .bg-slate-950\/70,
+.light .bg-slate-950\/60,
+.light .bg-slate-950\/90 {
+  background-color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.light .bg-black\/20,
+.light .bg-white\/\[0\.03\],
+.light .bg-white\/5 {
+  background-color: rgba(255, 255, 255, 0.66) !important;
+}
+
+.light .border-white\/10 {
+  border-color: rgba(148, 163, 184, 0.28) !important;
+}
+
+.light .text-blue-300 {
+  color: rgb(37 99 235) !important;
+}
+
+.light .text-emerald-300 {
+  color: rgb(5 150 105) !important;
+}
+
+.light .bg-blue-500\/10 {
+  background-color: rgba(59, 130, 246, 0.12) !important;
+}
+
+.light .bg-emerald-400\/10 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+}
+
+.light .border-emerald-400\/20 {
+  border-color: rgba(16, 185, 129, 0.24) !important;
+}
+
+.light .shadow-lg {
+  box-shadow: 0 18px 36px rgba(37, 99, 235, 0.18) !important;
+}
+
+.light .shadow-blue-500\/20 {
+  box-shadow: 0 18px 36px rgba(37, 99, 235, 0.18) !important;
+}
+
+.light .from-blue-500\/10,
+.light .to-violet-500\/10,
+.light .bg-blue-500\/10,
+.light .bg-white\/10 {
+  backdrop-filter: blur(10px);
+}
